@@ -1,5 +1,5 @@
 
-# Welcome to the techWriting wiki!
+# Welcome to my techWriting portfolio!
 
 ## Here I will showcase my recently acquired skills on technical writing!
 
