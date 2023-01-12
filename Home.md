@@ -12,6 +12,6 @@ Some of the courses I have taken so far:
 
 | Course | Status | Certificate |
 | ------ | ------ | ------ |
-| [Tech Writers Master Class](https://www.udemy.com/course/tech-writers-master-class/) | [Complete][hoverComplete] | [available here](https://www.udemy.com/certificate/UC-70429b6f-4da7-4213-8542-2ce5e3f04a31/) |
+| [Tech Writers Master Class](https://www.udemy.com/course/tech-writers-master-class/) | [Complete][hoverComplete] | [available here](https://www.udemy.com/certificate/UC-70429b6f-4da7-4213-8542-2ce5e3f04a31/ "Click here to see the certificate") |
 | [Technical Writing: How to write Software Documentation](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/) | [Ongoing][hoverOngoing] |  |
 | [Technical Writing: A quick start to Software Documentation](https://www.udemy.com/course/technical-writing-a-quick-start-to-software-documentation/) | [Complete][hoverComplete] | [no certificate][noCertificate] |
