@@ -13,6 +13,6 @@ Some of the courses I have taken so far:
 
 | Course | Status | Certificate |
 | ------ | ------ | ------ |
-| [Tech Writers Master Class](https://www.udemy.com/course/tech-writers-master-class/ "udemy") | [Complete][hoverComplete] | [available here](https://www.udemy.com/certificate/UC-70429b6f-4da7-4213-8542-2ce5e3f04a31/ "Click here to see the certificate") |
-| [Technical Writing: How to write Software Documentation](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/ "udemy") | [Ongoing][hoverOngoing] | [still unavailable][unavailable] |
-| [Technical Writing: A quick start to Software Documentation](https://www.udemy.com/course/technical-writing-a-quick-start-to-software-documentation/ "udemy") | [Complete][hoverComplete] | [no certificate][noCertificate] |
+| [Tech Writers Master Class](https://www.udemy.com/course/tech-writers-master-class/ "Click here to go to the course page at Udemy") | [Complete][hoverComplete] | [available here](https://www.udemy.com/certificate/UC-70429b6f-4da7-4213-8542-2ce5e3f04a31/ "Click here to see the certificate") |
+| [Technical Writing: How to write Software Documentation](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/ "Click here to go to the course page at Udemy") | [Ongoing][hoverOngoing] | [still unavailable][unavailable] |
+| [Technical Writing: A quick start to Software Documentation](https://www.udemy.com/course/technical-writing-a-quick-start-to-software-documentation/ "Click here to go to the course page at Udemy") | [Complete][hoverComplete] | [no certificate][noCertificate] |
