@@ -3,7 +3,7 @@
 
 ## Here I will showcase my recently acquired skills on technical writing!
 
-
+<br>
 Some of the courses I have taken so far:
 
 [hoverComplete]: ## "the course has been completed"
