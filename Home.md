@@ -5,6 +5,7 @@
 
 <br>
 Some of the courses I have taken so far:
+<br>
 
 [hoverComplete]: ## "the course has been completed"
 [hoverOngoing]: ## "I am still taking the course"
