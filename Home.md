@@ -1,7 +1,10 @@
+
 # Welcome to the techWriting wiki!
+
 ## Here I will showcase my recently acquired skills on technical writing!
 
 | Course | Status | Certificate |
 | ------ | ------ | ------ |
-| Tech Writers Master Class | Complete | [https://www.udemy.com/certificate/UC-70429b6f-4da7-4213-8542-2ce5e3f04a31/] |
-| Technical Writing: How to write Software Documentation | In Progress |  |
+| [Tech Writers Master Class](https://www.udemy.com/course/tech-writers-master-class/) | Complete | [available here](https://www.udemy.com/certificate/UC-70429b6f-4da7-4213-8542-2ce5e3f04a31/) |
+| [Technical Writing: How to write Software Documentation](https://www.udemy.com/course/start-your-career-as-user-assistance-developer/) | Ongoing |  |
+| [Technical Writing: A quick start to Software Documentation] (https://www.udemy.com/course/technical-writing-a-quick-start-to-software-documentation/) | Complete | not available |
