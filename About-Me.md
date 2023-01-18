@@ -8,7 +8,7 @@ I am now trying to migrate to the Technical Writing team of the company as it is
 [My Portfolio](https://ericthmoritsuka.github.io/)
 
 <div>
-<a href="https://ericthmoritsuka.github.io"><img src="https://github.com/ericthmoritsuka/techWriting/blob/main/img/portifolio.png" width="250px"></a>
+<a href="https://ericthmoritsuka.github.io"><img src="https://github.com/ericthmoritsuka/techWriting/blob/main/img/portifolio1.png" width="250px"></a>
 <a href="https://ericthmoritsuka.github.io/portifolio.html"><img src="https://github.com/ericthmoritsuka/techWriting/blob/main/img/portifolio2.png" width="400px"></a>
 </div>
 
