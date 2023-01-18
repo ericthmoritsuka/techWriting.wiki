@@ -9,8 +9,9 @@
 
 ## Table of Contents
 1. [About me](#about-me)
-1. [My Courses](#my-courses)
-2. [Material](#material)
+2. [My Courses](#my-courses)
+3. [Material](#material)
+4. [Examples](#examples)
 
 <br>
 
@@ -58,3 +59,12 @@ The material I have been using:
 
 <a href="https://www.amazon.com.br/Insiders-Guide-Technical-Writing/dp/1937434036" target="_blank"><img src="https://github.com/ericthmoritsuka/techWriting/blob/main/img/61LLqh-F5gL.jpg?raw=true" width="150px"></img></a>
 <p>The Insider's Guide to Technical Writing</p>
+
+---
+
+## Examples
+Some examples that I have already created in the company:
+- [Using MySQL Workbench as tool to work with the portal database](https://liferay.atlassian.net/wiki/spaces/~62fbd75955a1793215910301/pages/2152432742/Using+MySQL+Workbench+as+tool+to+work+with+the+portal+database)
+- [Using Partner Portal Locally: a how-to for interns!](https://liferay.atlassian.net/wiki/spaces/~62fbd75955a1793215910301/pages/2223113570/Using+Partner+Portal+Locally+a+how-to+for+interns)
+- [[Partner Portal] Solving front-end bugs in css: a how-to for interns!](https://liferay.atlassian.net/wiki/spaces/~62fbd75955a1793215910301/pages/2223670628/Partner+Portal+Solving+front-end+bugs+in+css+a+how-to+for+interns)
+
