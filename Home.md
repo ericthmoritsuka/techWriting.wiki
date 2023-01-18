@@ -8,7 +8,7 @@
 <br>
 
 ## Table of Contents
-1. [About me](#about-me)
+1. [About me](https://github.com/ericthmoritsuka/techWriting/wiki/About-Me)
 2. [My Courses](#my-courses)
 3. [Material](#material)
 4. [Examples](#examples)
