@@ -18,3 +18,7 @@ Some of the courses I have taken so far:
 
 <a href="https://www.udemy.com/certificate/UC-70429b6f-4da7-4213-8542-2ce5e3f04a31/"><img src="https://github.com/ericthmoritsuka/techWriting/blob/main/img/UC-70429b6f-4da7-4213-8542-2ce5e3f04a31.jpg" width="300px"></a>
 <a href="https://www.linkedin.com/feed/update/urn:li:activity:7010686134301143040/"><img src="https://github.com/ericthmoritsuka/techWriting/blob/main/img/1671477822539.jpeg" width="228px"></a>
+
+<br>
+
+### [Back to Home](https://github.com/ericthmoritsuka/techWriting/wiki)
