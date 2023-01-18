@@ -1,3 +1,5 @@
 ## About me:
 I am an aspiring front-end developer/technical writer trying to find my place in this world. I have first started studying programming back in 2016 but I had to stop for personal reasons. Last year (2021) I returned to the area and I have been studying ever since. Right now I am an intern in the Software Engineering Team and I have been solving bugs since the end of the last year.
 I am now trying to migrate to the Technical Writing team of the company as it is something that may suit me and my skills better.
+
+[Back to Home](#home)
